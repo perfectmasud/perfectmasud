@@ -1,25 +1,35 @@
 # Hi, I'm Masud Rana 👋
 
-**Diploma Agriculturist** · Crop Management • Farmer Advisory • Agriculture Content Creator
+**Digital Marketer & Web Developer**
 📍 Madarganj, Jamalpur, Bangladesh
 
-## About Me
+I build fast, mobile-first websites and management systems for schools, shops and local businesses — and grow their presence on Google and Facebook.
 
-- 🎓 Diploma in Agriculture — Shekendar Ali Chowdhury Agriculture Diploma Institute (2026)
-- 🌾 Field Attachment Training at the Department of Agricultural Extension (DAE), Madarganj
-- 👨‍🌾 I advise farmers on crop management, IPM, and soil & fertilizer use
-- 🎬 I create Bengali agriculture explainer videos for farmers
-- 📚 Currently preparing for a BSc in Agriculture abroad (IELTS in progress)
-- 🧺 Founder of Laundry Express, Madarganj
+## What I Do
+
+- 🌐 **Website Development** — mobile-friendly, fast websites for schools, businesses and e-commerce
+- 🗂️ **Web Apps & Management Systems** — online panels for admissions, orders, accounts and office work
+- 🔍 **SEO & Google Presence** — search visibility, Google Business Profile and AI-search readiness
+- 📣 **Social Media Marketing** — Facebook page setup, content and promotion
 
 ## Skills
 
-Integrated Pest Management (IPM) · Soil Testing & Fertilizer Recommendation · Crop Production Technology · Seed Production & Quality Control · Irrigation & Water Management · Agricultural Extension Services · Farm Planning & Management · Agricultural Digital Content
+HTML · CSS · JavaScript · PHP & Laravel (Ostad certified) · Firebase (Hosting, Firestore, Auth) · SEO · Google Business Profile · Facebook Marketing
 
-## Featured
+## Live Work
 
-- 🌐 Portfolio: https://perfectmasud.github.io/
-- 📄 CV: https://perfectmasud.github.io/Masud-Rana-CV.pdf
+- 🏫 **Jinnah School** — school website + office management panel: [jinnahschoolbd.com](https://jinnahschoolbd.com)
+- 🧺 **Laundry Express** — online laundry ordering & management (co-owner): [laundrybd.web.app](https://laundrybd.web.app)
+- 🛍️ **Laboni Shop** — online shop: [labonishop.web.app](https://labonishop.web.app)
+- 🌐 **Portfolio** — [perfectmasud.github.io](https://perfectmasud.github.io)
+
+## Also — Agriculture
+
+- 🎓 Diploma in Agriculture — Sekandar Ali Chowdhury Agriculture Diploma Institute (2026)
+- 🌾 Field attachment at the Department of Agricultural Extension (DAE), Madarganj
+- 👨‍🌾 I advise farmers on crop management, IPM, and soil & fertilizer use, and make Bengali agriculture explainer videos
+- 📚 Preparing for a BSc in Agriculture abroad (IELTS in progress)
+- ✍️ Author of *The Time Weaver's Dilemma* (as HM Masud Rana)
 
 ## Connect With Me
 
