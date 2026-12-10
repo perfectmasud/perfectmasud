@@ -18,6 +18,7 @@ HTML · CSS · JavaScript · PHP & Laravel (Ostad certified) · Firebase (Hostin
 
 ## Live Work
 
+- 📊 **BTEB Result BD** — BTEB result checker by roll number (20 curricula): [BTEB Result BD](https://btebresultbd.com)
 - 🏫 **Jinnah School** — school website + office management panel: [jinnahschoolbd.com](https://jinnahschoolbd.com)
 - 🧺 **Laundry Express** — online laundry ordering & management (co-owner): [laundrybd.web.app](https://laundrybd.web.app)
 - 🛍️ **Laboni Shop** — online shop: [labonishop.web.app](https://labonishop.web.app)
